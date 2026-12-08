@@ -18,20 +18,28 @@ export const nav = [
 ]
 
 export const stats = [
-  { value: '170k', label: 'monthly accesses on apps my team keeps running (120k web, 50k mobile)' },
-  { value: '138', label: 'merged PRs in 2026 on the Engine web platform' },
-  { value: '8 yrs', label: 'shipping web, mobile and platform code' },
+  { value: '8 yrs', label: 'Frontend, mobile and platform engineering' },
+  { value: '120k / 50k', label: 'Monthly web / mobile users on the apps my team owns in production' },
+  { value: '3,000+', label: 'Users on Arcana, a product I founded solo (web, iOS, Android)' },
+  { value: '18 mo', label: 'AI-driven engineering workflow' },
 ]
 
 export const now = {
   intro:
-    'For the last 18 months I build and run software with teams of AI agents. I orchestrate OpenBot, Claude, Cursor, Grok, Kimi and Gemini, plus local models through Ollama when a task needs to stay private or cheap, and keep humans in the loop for decisions, review and release.',
+    'For the last 18 months I build and run software with AI agents. OpenBot is my main workspace, and I pick Claude, Cursor, Grok, Kimi, Gemini or local models (Ollama) per task, keeping humans in the loop for decisions, review and release.',
   points: [
-    { title: 'Orchestrate', text: 'Split work across specialised agents, each with a clear role, scope and budget.' },
-    { title: 'Connect', text: 'Wire agents together on demand with a local hub instead of copy-pasting context between terminals.' },
+    { title: 'Delegate', text: 'Give each task to the model that fits it best, with a clear role, scope and budget.' },
+    { title: 'Connect', text: 'Link agents to the tools and context they need instead of copy-pasting between terminals.' },
     { title: 'Verify', text: 'Every change is built, linted and checked on real screens before it reaches a person for review.' },
   ],
-  agents: ['OpenBot', 'Claude', 'Cursor', 'Grok', 'Kimi', 'Gemini', 'Local models (Ollama, when needed)'],
+  agents: [
+    { name: 'Claude', tag: 'coding and code review' },
+    { name: 'Cursor', tag: 'in-editor changes' },
+    { name: 'Grok', tag: 'research and current info' },
+    { name: 'Kimi', tag: 'long documents' },
+    { name: 'Gemini', tag: 'multimodal, large context' },
+    { name: 'Local models (Ollama)', tag: 'private or offline work' },
+  ],
 }
 
 export type CaseStudy = { name: string; kind: string; text: string; stack: string[] }
@@ -87,7 +95,7 @@ export type Job = { role: string; org: string; period?: string; text: string; bu
 // Add or reorder entries here. `period` is optional.
 export const experience: Job[] = [
   {
-    role: 'Senior Software Engineer, Platform Web Foundation (frontend platform)',
+    role: 'Senior Software Engineer, Platform Web Foundation',
     org: 'Engine',
     period: 'Sep 2025 to present',
     text: 'Platform Web Foundation team at a B2B travel company with $2.2B in annual revenue (2026). My team owns the foundation under the web and mobile apps (about 120k monthly accesses on web and 50k on mobile) and the release process. If something breaks in production, we are the on-call rotation. 138 merged PRs from Jan to Dec 2026.',
