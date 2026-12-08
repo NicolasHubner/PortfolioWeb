@@ -18,8 +18,8 @@ export const nav = [
 ]
 
 export const stats = [
-  { value: '138', label: 'merged PRs in 2026 on a $2.2B-revenue web platform' },
-  { value: '50k+', label: 'active users on the products I led at Pontua' },
+  { value: '170k', label: 'monthly accesses on apps my team keeps running (120k web, 50k mobile)' },
+  { value: '138', label: 'merged PRs in 2026 on the Engine web platform' },
   { value: '8 yrs', label: 'shipping web, mobile and platform code' },
 ]
 
@@ -90,8 +90,9 @@ export const experience: Job[] = [
     role: 'Senior Software Engineer, Platform Web Foundation (frontend platform)',
     org: 'Engine',
     period: 'Sep 2025 to present',
-    text: 'Platform Web Foundation team at a B2B travel company with $2.2B in annual revenue (2026). I own the foundation of the web and mobile apps and the release process, work across teams on everything frontend, and take production on-call. 138 merged PRs from Jan to Dec 2026.',
+    text: 'Platform Web Foundation team at a B2B travel company with $2.2B in annual revenue (2026). My team owns the foundation under the web and mobile apps (about 120k monthly accesses on web and 50k on mobile) and the release process. If something breaks in production, we are the on-call rotation. 138 merged PRs from Jan to Dec 2026.',
     bullets: [
+      'Foundation and reliability: shared platform under the web and mobile apps, release management, production on-call and incident response, observability.',
       'Platform upgrades across the monorepo: React Router 6 to 7 (host branches and codemods for typed loaders) and React 18 to 19, with shared libraries made to work on both react-query v4 and v5 before the switch.',
       'TypeScript 7 (tsgo): started as a POC with typecheck about 6.8x faster, then migrated apps and the whole workspace, with CI guards. i18next 26 and its selector API rolled out to every app.',
       'Module Federation: made a standalone app a runtime remote loaded by the main shell behind a feature flag, and fixed what came with it (shared singletons, CSS scope, telemetry, routes, a CORS root cause traced to a browser header).',
@@ -149,11 +150,18 @@ export const experience: Job[] = [
     text: 'Five on-demand web and mobile apps and healthcare platform API integrations on AWS.',
     tags: ['React', 'React Native', 'AWS'],
   },
+  {
+    role: 'Full Stack Junior',
+    org: 'NSpaceBr',
+    period: 'Jul 2019 to Mar 2021',
+    text: 'First engineering job: Node.js and React work, bug fixing every sprint, API testing with Postman and documentation that cut onboarding time by 20%.',
+    tags: ['Node.js', 'React', 'Postman'],
+  },
 ]
 
 export const education = [
   { degree: "Bachelor's, Advertising and Public Relations", school: 'UFMG', period: '2019 to 2023' },
-  { degree: 'Computational Civil Engineering Production', school: 'CEFET', period: '2012 to 2016' },
+  { degree: 'Civil Engineering / Production', school: 'CEFET-MG', period: '2012 to 2016' },
 ]
 
 export const skills = [
