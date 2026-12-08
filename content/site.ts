@@ -18,9 +18,10 @@ export const nav = [
 ]
 
 export const stats = [
-  { value: '170k', label: 'monthly accesses on apps my team keeps running (120k web, 50k mobile)' },
-  { value: '138', label: 'merged PRs in 2026 on the Engine web platform' },
-  { value: '8 yrs', label: 'shipping web, mobile and platform code' },
+  { value: '8 yrs', label: 'building web, mobile and platform software' },
+  { value: '4x', label: 'more deploys after a CI/CD redesign I led' },
+  { value: '1.5B+', label: 'public healthcare records in a data pipeline I built' },
+  { value: '3,000+', label: 'users on a product I founded and built alone' },
 ]
 
 export const now = {
@@ -31,7 +32,14 @@ export const now = {
     { title: 'Connect', text: 'Wire agents together on demand with a local hub instead of copy-pasting context between terminals.' },
     { title: 'Verify', text: 'Every change is built, linted and checked on real screens before it reaches a person for review.' },
   ],
-  agents: ['OpenBot', 'Claude', 'Cursor', 'Grok', 'Kimi', 'Gemini', 'Local models (Ollama, when needed)'],
+  agents: [
+    { name: 'Claude', tag: 'coding and code review' },
+    { name: 'Cursor', tag: 'in-editor changes' },
+    { name: 'Grok', tag: 'research and current info' },
+    { name: 'Kimi', tag: 'long documents' },
+    { name: 'Gemini', tag: 'multimodal, large context' },
+    { name: 'Local models (Ollama)', tag: 'private or offline work' },
+  ],
 }
 
 export type CaseStudy = { name: string; kind: string; text: string; stack: string[] }

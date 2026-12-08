@@ -63,8 +63,8 @@ const Home: NextPage = () => (
             <p className="pill"><span className="dot" aria-hidden="true" />{profile.role} · {profile.location}</p>
             <h1 id="hero-title">I build software with <span className="grad">teams of AI agents</span>.</h1>
             <p className="lead">
-              Senior frontend and platform engineer with about 8 years across web and mobile. At Engine I own releases and the web and mobile foundation:
-              CI/CD, A/B and release testing, Module Federation, Vite, major upgrades and cross-team work. Since 2025 I run multi-agent systems that cut delivery cycles from weeks to days.
+              Senior frontend and platform engineer with about 8 years of building web and mobile products. Today I own the shared foundation and the release process behind the web and mobile apps of a large B2B company.
+              Since 2025 my workflow has been AI-driven, using a mix of models chosen per task, with people still making the decisions and doing the reviews.
             </p>
             <div className="actions">
               <a className="btn btn-primary" href="#work">View work</a>
@@ -105,12 +105,12 @@ const Home: NextPage = () => (
                   ))}
                 </ul>
               </div>
-              <figure className="diagram" aria-label="Diagram: one hub connecting OpenBot, Claude, Cursor, Grok, Kimi, Gemini and local models">
-                <div className="diagram-hub">agent hub</div>
+              <figure className="diagram" aria-label="Diagram: OpenBot is my main workspace, alongside Claude, Cursor, Grok, Kimi, Gemini and local models, each with a usage tag">
+                <div className="diagram-hub">OpenBot<span className="tag">main workspace</span></div>
                 <ul className="diagram-nodes">
-                  {now.agents.map((a) => <li key={a}>{a}</li>)}
+                  {now.agents.map((a) => <li key={a.name}>{a.name}<span className="tag">{a.tag}</span></li>)}
                 </ul>
-                <figcaption>One hub, many models. Agents join and leave on demand, and links exist only when work needs coordination.</figcaption>
+                <figcaption>OpenBot is my main workspace. For each task I pick the model that fits it best.</figcaption>
               </figure>
             </div>
           </Reveal>
