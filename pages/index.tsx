@@ -81,10 +81,10 @@ const Home: NextPage = () => (
           </div>
           <div className="hero-photo">
             <Image
-              src="/Nicolas.jpeg"
+              src="/profile.jpg"
               alt="Portrait of Nicolas Hübner"
-              width={600}
-              height={800}
+              width={400}
+              height={400}
               priority
               sizes="(max-width: 900px) 70vw, 420px"
             />
