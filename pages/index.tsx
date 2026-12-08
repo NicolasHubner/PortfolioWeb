@@ -6,9 +6,9 @@ import Reveal from '../components/Reveal'
 import { Arrow, GitHub, LinkedIn, Mail } from '../components/Icons'
 import { caseStudies, education, experience, now, profile, repos, skills, stats } from '../content/site'
 
-const title = 'Nicolas Hübner | Senior Software Engineer, React Native and AI'
+const title = 'Nicolas Hübner | Senior Software Engineer, Frontend Platform and AI'
 const description =
-  'Senior Software Engineer in São Paulo, Brazil with about 8 years of experience. React Native specialist and AI engineer: I build web and mobile products with teams of AI agents.'
+  'Senior Software Engineer in São Paulo, Brazil with about 8 years of experience. frontend platform and AI engineer: I build web and mobile products with teams of AI agents.'
 
 const Chips = ({ items }: { items: string[] }) => (
   <ul className="chips">
@@ -63,8 +63,8 @@ const Home: NextPage = () => (
             <p className="pill"><span className="dot" aria-hidden="true" />{profile.role} · {profile.location}</p>
             <h1 id="hero-title">I build software with <span className="grad">teams of AI agents</span>.</h1>
             <p className="lead">
-              Senior Software Engineer and React Native specialist with about 8 years of experience. I work on the Platform Web Foundation team at Engine,
-              owning releases and the web and mobile foundation, and I design and run multi-agent systems that cut delivery cycles from weeks to days.
+              Senior frontend and platform engineer with about 8 years across web and mobile. At Engine I own releases and the web and mobile foundation:
+              CI/CD, A/B and release testing, Module Federation, Vite, major upgrades and cross-team work. Since 2025 I run multi-agent systems that cut delivery cycles from weeks to days.
             </p>
             <div className="actions">
               <a className="btn btn-primary" href="#work">View work</a>
@@ -105,12 +105,12 @@ const Home: NextPage = () => (
                   ))}
                 </ul>
               </div>
-              <figure className="diagram" aria-label="Diagram: a hub connecting OpenBot, Claude, Grok and Ollama">
-                <div className="diagram-hub">hub</div>
-                <ul>
-                  {now.agents.map((a) => <li key={a}><span aria-hidden="true">↔</span> {a}</li>)}
+              <figure className="diagram" aria-label="Diagram: one hub connecting OpenBot, Claude, Cursor, Grok, Kimi, Gemini and local models">
+                <div className="diagram-hub">agent hub</div>
+                <ul className="diagram-nodes">
+                  {now.agents.map((a) => <li key={a}>{a}</li>)}
                 </ul>
-                <figcaption>Agents join and leave on demand. Links are made only when coordination is needed.</figcaption>
+                <figcaption>One hub, many models. Agents join and leave on demand, and links exist only when work needs coordination.</figcaption>
               </figure>
             </div>
           </Reveal>
@@ -159,6 +159,7 @@ const Home: NextPage = () => (
                   <h3>{j.role}</h3>
                   <p className="org">{j.org}</p>
                   <p>{j.text}</p>
+                  {j.bullets && <ul className="bullets">{j.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
                   {j.tags.length > 0 && <Chips items={j.tags} />}
                 </li>
               ))}

@@ -18,20 +18,20 @@ export const nav = [
 ]
 
 export const stats = [
-  { value: '~8', label: 'years engineering' },
-  { value: '50k+', label: 'users on apps I led' },
-  { value: '1.5B+', label: 'records in a data pipeline' },
+  { value: '170k', label: 'monthly accesses on apps my team keeps running (120k web, 50k mobile)' },
+  { value: '138', label: 'merged PRs in 2026 on the Engine web platform' },
+  { value: '8 yrs', label: 'shipping web, mobile and platform code' },
 ]
 
 export const now = {
   intro:
-    'For the last 18 months I build and run software with teams of AI agents. I orchestrate OpenBot, Claude and Grok, plus local models through Ollama, and keep humans in the loop for decisions, review and release.',
+    'For the last 18 months I build and run software with teams of AI agents. I orchestrate OpenBot, Claude, Cursor, Grok, Kimi and Gemini, plus local models through Ollama when a task needs to stay private or cheap, and keep humans in the loop for decisions, review and release.',
   points: [
     { title: 'Orchestrate', text: 'Split work across specialised agents, each with a clear role, scope and budget.' },
     { title: 'Connect', text: 'Wire agents together on demand with a local hub instead of copy-pasting context between terminals.' },
     { title: 'Verify', text: 'Every change is built, linted and checked on real screens before it reaches a person for review.' },
   ],
-  agents: ['OpenBot', 'Claude', 'Grok', 'Ollama'],
+  agents: ['OpenBot', 'Claude', 'Cursor', 'Grok', 'Kimi', 'Gemini', 'Local models (Ollama, when needed)'],
 }
 
 export type CaseStudy = { name: string; kind: string; text: string; stack: string[] }
@@ -44,10 +44,10 @@ export const caseStudies: CaseStudy[] = [
     stack: ['Next.js', 'Expo', 'Turborepo', 'Stripe', 'Sentry', 'PostHog'],
   },
   {
-    name: 'Clinic Automation',
+    name: 'Clinic CRM on WhatsApp',
     kind: 'Product · in production · 2026',
-    text: 'End-to-end automation for a medical clinic handling 1,000+ patients a month: lead capture, qualification, booking, care follow-up and reactivation across 15+ workflows, WhatsApp messaging, an API that unifies CRM and scheduling data, and an admin panel with role-based access. Self-hosted with monitoring and alerts.',
-    stack: ['n8n', 'Hono', 'Next.js', 'PostgreSQL', 'Docker'],
+    text: 'A WhatsApp-first CRM I built for a doctor, so the whole practice runs from one place: conversations, patients and history stored securely. Hosted on a Hetzner VPS behind Cloudflare, with two fallbacks, hardened Docker containers and PostgreSQL.',
+    stack: ['WhatsApp', 'PostgreSQL', 'Docker', 'Hetzner', 'Cloudflare'],
   },
   {
     name: 'Healthcare Data Pipeline',
@@ -68,12 +68,6 @@ export const repos: Repo[] = [
     note: 'MIT',
   },
   {
-    name: 'Tranzio-Transport-App',
-    url: 'https://github.com/NicolasHubner/Tranzio-Transport-App',
-    text: 'Transport mobile app built with Expo and TypeScript, with Android release build setup.',
-    stack: ['Expo', 'React Native', 'TypeScript'],
-  },
-  {
     name: 'Rpa_Sus_PA_IN',
     url: 'https://github.com/NicolasHubner/Rpa_Sus_PA_IN',
     text: 'Reads DBF files of Brazilian public healthcare data, processes them in parallel batches and indexes them into a 3-node Elasticsearch cluster with Kibana monitoring.',
@@ -88,29 +82,51 @@ export const repos: Repo[] = [
   },
 ]
 
-export type Job = { role: string; org: string; period?: string; text: string; tags: string[] }
+export type Job = { role: string; org: string; period?: string; text: string; bullets?: string[]; tags: string[] }
 
 // Add or reorder entries here. `period` is optional.
 export const experience: Job[] = [
   {
-    role: 'Senior Software Engineer, Platform Web Foundation',
+    role: 'Senior Software Engineer, Platform Web Foundation (frontend platform)',
     org: 'Engine',
     period: 'Sep 2025 to present',
-    text: 'Platform Web Foundation team at a B2B travel company with $2.2B in annual revenue (2026). I own the foundation of the web and mobile apps (architecture, module federation across repositories, security and dependency hygiene) and the release process, plus production on-call and AI-assisted engineering workflows.',
-    tags: ['React Router 7', 'React Native', 'Expo', 'Platform'],
+    text: 'Platform Web Foundation team at a B2B travel company with $2.2B in annual revenue (2026). My team owns the foundation under the web and mobile apps (about 120k monthly accesses on web and 50k on mobile) and the release process. If something breaks in production, we are the on-call rotation. 138 merged PRs from Jan to Dec 2026.',
+    bullets: [
+      'Foundation and reliability: shared platform under the web and mobile apps, release management, production on-call and incident response, observability.',
+      'Platform upgrades across the monorepo: React Router 6 to 7 (host branches and codemods for typed loaders) and React 18 to 19, with shared libraries made to work on both react-query v4 and v5 before the switch.',
+      'TypeScript 7 (tsgo): started as a POC with typecheck about 6.8x faster, then migrated apps and the whole workspace, with CI guards. i18next 26 and its selector API rolled out to every app.',
+      'Module Federation: made a standalone app a runtime remote loaded by the main shell behind a feature flag, and fixed what came with it (shared singletons, CSS scope, telemetry, routes, a CORS root cause traced to a browser header).',
+      'CI/CD and release: deploy scripts, promotion chain, PR preview environments, staging and production previews, e2e coverage, A/B and flag-based rollouts.',
+      'Mobile: Android minSdk upgrades, Expo 54, consent-gated product guides with a kill switch, and auth fixes off the login critical path.',
+      'Vite and package upgrades, dependency hygiene and observability work across the web apps.',
+    ],
+    tags: ['React 19', 'React Router 7', 'TypeScript 7', 'Module Federation', 'Vite', 'CI/CD', 'A/B testing', 'Expo'],
   },
   {
     role: 'Lead Software Engineer',
     org: 'Pontua',
     period: 'Oct 2024 to Sep 2025',
-    text: 'Moved a legacy monolith to microservices on AWS for 50k+ active users, cut backend latency by 45% and downtime incidents by 80%. Led a React Native and Expo app with offline support, and CI/CD that made releases 4x faster with 70% fewer regressions. Mentoring and design reviews.',
-    tags: ['AWS', 'Terraform', 'React Native', 'CI/CD', 'Stripe'],
+    text: 'Led engineering for a platform with 50k+ active users: backend, web and mobile.',
+    bullets: [
+      'Moved a legacy monolith to microservices on AWS (ECS, Terraform, load balancer, API Gateway, observability): backend latency down 45%, downtime incidents down 80%.',
+      'Led a React Native and Expo app with offline support for 50k+ users.',
+      'Built a modular frontend with React Router 7 and Storybook shared across web and mobile: UI bugs down 35%.',
+      'Checkout with Stripe, Intercom and HubSpot: conversion up 22%.',
+      'CI/CD with API contract versioning and staged deploys: releases 4x faster, 70% fewer regressions.',
+      'Mentoring and design reviews.',
+    ],
+    tags: ['AWS', 'Terraform', 'React Native', 'React Router 7', 'Storybook', 'CI/CD', 'Stripe'],
   },
   {
     role: 'Senior Software Engineer',
     org: 'Pontua',
     period: 'Jan 2024 to Oct 2024',
-    text: 'Built the mobile app from scratch for 40,000 active users, with CI/CD, native Swift and Kotlin modules, and a project foundation that supports five future projects.',
+    text: 'Built the mobile app from scratch for 40,000 active users.',
+    bullets: [
+      'CI/CD from day one, plus native Swift and Kotlin modules.',
+      'A reusable project foundation (+30% efficiency) that supports five future projects.',
+      'Tests with React Native Testing Library and Jest.',
+    ],
     tags: ['React Native', 'Swift', 'Kotlin', 'Jest'],
   },
   {
@@ -134,11 +150,18 @@ export const experience: Job[] = [
     text: 'Five on-demand web and mobile apps and healthcare platform API integrations on AWS.',
     tags: ['React', 'React Native', 'AWS'],
   },
+  {
+    role: 'Full Stack Junior',
+    org: 'NSpaceBr',
+    period: 'Jul 2019 to Mar 2021',
+    text: 'First engineering job: Node.js and React work, bug fixing every sprint, API testing with Postman and documentation that cut onboarding time by 20%.',
+    tags: ['Node.js', 'React', 'Postman'],
+  },
 ]
 
 export const education = [
   { degree: "Bachelor's, Advertising and Public Relations", school: 'UFMG', period: '2019 to 2023' },
-  { degree: 'Computational Civil Engineering Production', school: 'UFCIMG', period: '2012 to 2016' },
+  { degree: 'Civil Engineering / Production', school: 'CEFET-MG', period: '2012 to 2016' },
 ]
 
 export const skills = [
