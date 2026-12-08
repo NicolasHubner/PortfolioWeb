@@ -26,10 +26,10 @@ export const stats = [
 
 export const now = {
   intro:
-    'For the last 18 months I build and run software with teams of AI agents. I orchestrate OpenBot, Claude, Cursor, Grok, Kimi and Gemini, plus local models through Ollama when a task needs to stay private or cheap, and keep humans in the loop for decisions, review and release.',
+    'For the last 18 months I build and run software with AI agents. OpenBot is my main workspace, and I pick Claude, Cursor, Grok, Kimi, Gemini or local models (Ollama) per task, keeping humans in the loop for decisions, review and release.',
   points: [
-    { title: 'Orchestrate', text: 'Split work across specialised agents, each with a clear role, scope and budget.' },
-    { title: 'Connect', text: 'Wire agents together on demand with a local hub instead of copy-pasting context between terminals.' },
+    { title: 'Delegate', text: 'Give each task to the model that fits it best, with a clear role, scope and budget.' },
+    { title: 'Connect', text: 'Link agents to the tools and context they need instead of copy-pasting between terminals.' },
     { title: 'Verify', text: 'Every change is built, linted and checked on real screens before it reaches a person for review.' },
   ],
   agents: [
