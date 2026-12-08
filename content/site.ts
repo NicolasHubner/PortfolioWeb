@@ -18,10 +18,10 @@ export const nav = [
 ]
 
 export const stats = [
-  { value: '8 yrs', label: 'building web, mobile and platform software' },
-  { value: '4x', label: 'more deploys after a CI/CD redesign I led' },
-  { value: '1.5B+', label: 'public healthcare records in a data pipeline I built' },
-  { value: '3,000+', label: 'users on a product I founded and built alone' },
+  { value: '8 yrs', label: 'Frontend, mobile and platform engineering' },
+  { value: '120k / 50k', label: 'Monthly web / mobile users on the apps my team owns in production' },
+  { value: '3,000+', label: 'Users on Arcana, a product I founded solo (web, iOS, Android)' },
+  { value: '18 mo', label: 'AI-driven engineering workflow' },
 ]
 
 export const now = {
