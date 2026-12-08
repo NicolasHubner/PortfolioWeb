@@ -63,8 +63,8 @@ const Home: NextPage = () => (
             <p className="pill"><span className="dot" aria-hidden="true" />{profile.role} · {profile.location}</p>
             <h1 id="hero-title">I build software with <span className="grad">teams of AI agents</span>.</h1>
             <p className="lead">
-              Senior Software Engineer and React Native specialist with about 8 years of experience. I work on frontend and
-              mobile platform engineering at Engine, and I design and run multi-agent systems that cut delivery cycles from weeks to days.
+              Senior Software Engineer and React Native specialist with about 8 years of experience. I work on the Platform Web Foundation team at Engine,
+              owning releases and the web and mobile foundation, and I design and run multi-agent systems that cut delivery cycles from weeks to days.
             </p>
             <div className="actions">
               <a className="btn btn-primary" href="#work">View work</a>

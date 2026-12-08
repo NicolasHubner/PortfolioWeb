@@ -93,10 +93,10 @@ export type Job = { role: string; org: string; period?: string; text: string; ta
 // Add or reorder entries here. `period` is optional.
 export const experience: Job[] = [
   {
-    role: 'Senior Software Engineer, Frontend & Mobile Platform',
+    role: 'Senior Software Engineer, Platform Web Foundation',
     org: 'Engine',
     period: 'Sep 2025 to present',
-    text: 'Platform engineering for a B2B travel product: architecture, module federation across repositories, security and dependency hygiene, and AI-assisted engineering workflows. Also release management and production on-call.',
+    text: 'Platform Web Foundation team at a B2B travel company with $2.2B in annual revenue (2026). I own the foundation of the web and mobile apps (architecture, module federation across repositories, security and dependency hygiene) and the release process, plus production on-call and AI-assisted engineering workflows.',
     tags: ['React Router 7', 'React Native', 'Expo', 'Platform'],
   },
   {
